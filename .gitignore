@@ -1,13 +1,14 @@
-# python
+@"
+
+# Python cache
 __pycache__/
-*.pyc
+*.py[cod]
 .venv/
-venv/
-.pytest_cache/
-.env
-# runtime state (models, logs, reports) is created at run time
-runtime/
+
+# MLflow generated files
 mlruns/
-# frontend
-frontend/node_modules/
-frontend/dist/
+mlflow.db
+
+# Local environment
+.env
+"@ | Add-Content .gitignore
