@@ -12,3 +12,7 @@ mlflow.db
 # Local environment
 .env
 "@ | Add-Content .gitignore
+# Dependencies
+frontend/node_modules/
+# Runtime files
+runtime/
