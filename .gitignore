@@ -1,0 +1,13 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.env
+# runtime state (models, logs, reports) is created at run time
+runtime/
+mlruns/
+# frontend
+frontend/node_modules/
+frontend/dist/

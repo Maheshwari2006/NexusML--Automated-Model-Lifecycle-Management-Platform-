@@ -1,0 +1,4 @@
+# Optional: also log experiments to a local MLflow file store (runtime/mlruns).
+# The platform works without it and always writes runtime/experiments.jsonl.
+-r requirements.txt
+mlflow>=2.14
